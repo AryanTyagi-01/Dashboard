@@ -1,5 +1,7 @@
 import { Link } from "react-router-dom";
-// import Login from "./Login";
+import { FaTachometerAlt ,  FaUser,  FaChartBar, FaCog, FaQuestionCircle } from "react-icons/fa";
+
+
 
 function Sidebar() {
   return (
@@ -7,11 +9,11 @@ function Sidebar() {
         <h1 className="title">My Dashboard </h1>
         <nav>
           <ul>
-            <li className="li"><Link to="/Dashboard">Dashboard</Link></li>
-            <li className="li"><Link to="/profile">Profile</Link></li>
-            <li className="li"><Link to="/report">Reports</Link></li>
-            <li className="li"><Link to="/setting">Settings</Link></li>
-            <li className="li"><Link to="/help">Help</Link></li>
+            <li className="li"><Link to="/Dashboard"><FaTachometerAlt />Dashboard</Link></li>
+            <li className="li"><Link to="/profile">< FaUser/>Profile</Link></li>
+            <li className="li"><Link to="/report"><  FaChartBar/>Reports</Link></li>
+            <li className="li"><Link to="/setting"><FaCog/>Setting</Link></li>
+            <li className="li"><Link to="/help"><FaQuestionCircle/>Help</Link></li>
           </ul>
         </nav>
       </div>
